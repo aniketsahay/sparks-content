@@ -1,369 +1,369 @@
 {
-  "version": "2026-11-13",
-  "generated_at": "2026-11-13T10:26:53Z",
+  "version": "2026-11-16",
+  "generated_at": "2026-11-16T10:31:54Z",
   "content": {
     "shower": [
       {
-        "id": "gen_shower_20261113_001",
-        "thought": "We spend our whole lives learning how to be ourselves, but we're never sure if we actually succeeded.",
+        "id": "gen_shower_20261116_001",
+        "thought": "We spend the first part of our lives learning how to be ourselves, and the rest of it unlearning what we were taught about who that should be.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_002",
-        "thought": "Time moves slower when you're waiting for something because your brain is checking more often—you're literally experiencing more moments.",
+        "id": "gen_shower_20261116_002",
+        "thought": "The people who hurt you the most are often just people who were hurt first and never learned how to stop.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_003",
-        "thought": "You can't remember most of your life, but it still shaped who you are, like a sculpture carved by invisible hands.",
+        "id": "gen_shower_20261116_003",
+        "thought": "You're nostalgic for moments that were happening while you were wishing you were somewhere else.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_004",
-        "thought": "The scariest part about getting older isn't death—it's realizing how little you understand about being alive.",
+        "id": "gen_shower_20261116_004",
+        "thought": "Every person you'll ever meet knows something you don't, but most will never think to tell you.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_005",
-        "thought": "Every conversation you have is half you trying to explain yourself and half you imagining how they're interpreting you.",
+        "id": "gen_shower_20261116_005",
+        "thought": "The scariest thing about success is realizing nobody actually knows what they're doing, including the people at the top.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_006",
-        "thought": "You've probably forgotten the single most important advice someone ever gave you.",
+        "id": "gen_shower_20261116_006",
+        "thought": "You can't remember most of your life, but it shaped all of you—like wind on a landscape you don't remember seeing.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_007",
-        "thought": "Nostalgia is just your brain editing the past to match your mood better than it actually was.",
+        "id": "gen_shower_20261116_007",
+        "thought": "Boredom might be the only honest emotion we have, because every other one is trying to convince us of something.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_008",
-        "thought": "If you had to teach someone how to be human, you'd realize you don't actually know.",
+        "id": "gen_shower_20261116_008",
+        "thought": "The worst part about being right is that it doesn't feel as good as being understood.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_009",
-        "thought": "The people you miss the most are often the ones you didn't appreciate while they were here.",
+        "id": "gen_shower_20261116_009",
+        "thought": "We treat our bodies like rental cars we're returning at the end of the month.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_010",
-        "thought": "You've never seen your own face—not really. You've only ever seen its reflection or a flattened image.",
+        "id": "gen_shower_20261116_010",
+        "thought": "Most of your personality is just learned survival tactics from things that don't threaten you anymore.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_011",
-        "thought": "Comfort is the enemy of growth, which is why happiness and progress are almost never the same thing.",
+        "id": "gen_shower_20261116_011",
+        "thought": "You've probably forgotten more moments of genuine happiness than you've had recently.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_012",
-        "thought": "Your childhood best friend became a stranger slowly enough that you didn't notice the exact moment it happened.",
+        "id": "gen_shower_20261116_012",
+        "thought": "The internet has made it so you can find proof for almost anything, which means proof doesn't mean what it used to.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_013",
-        "thought": "We say \"I have no idea\" when we mean we have no answer, but we're usually full of ideas—just not the right ones.",
+        "id": "gen_shower_20261116_013",
+        "thought": "We're all just trying to turn our pain into wisdom before we run out of time.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_014",
-        "thought": "The saddest part about getting what you want is realizing you wanted the wrong thing all along.",
+        "id": "gen_shower_20261116_014",
+        "thought": "If you could see how often you cross someone's mind, you'd never feel lonely the same way again.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_015",
-        "thought": "You're more similar to a stranger than you are different, yet that small difference is all you can see.",
+        "id": "gen_shower_20261116_015",
+        "thought": "The people you admire most are probably struggling with insecurities that would surprise you, because vulnerability is invisible from the outside.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_016",
-        "thought": "Overthinking isn't your brain trying to solve the problem—it's your brain afraid of being quiet.",
+        "id": "gen_shower_20261116_016",
+        "thought": "You're having a conversation with a different version of yourself every time you talk to someone new—and they're all true.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_017",
-        "thought": "Most of what you believe about yourself isn't based on evidence; it's based on a handful of moments you misinterpreted.",
+        "id": "gen_shower_20261116_017",
+        "thought": "Silence has become scarce enough that people are starting to fear it instead of seek it.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_018",
-        "thought": "The fact that you're aware you're going to die might actually be your greatest advantage, not your biggest burden.",
+        "id": "gen_shower_20261116_018",
+        "thought": "The only time you ever truly see someone is right before you stop looking.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_019",
-        "thought": "You keep trying to be someone, when what the world actually needs is for you to stop trying.",
+        "id": "gen_shower_20261116_019",
+        "thought": "We're afraid of being alone, but most of our deepest moments happen in solitude we're running from.",
         "type": "shower",
         "source": "generated"
       },
       {
-        "id": "gen_shower_20261113_020",
-        "thought": "Regret is just your brain running a simulation of alternate lives and choosing to be sad about the one you're actually living.",
+        "id": "gen_shower_20261116_020",
+        "thought": "Regrets about what you didn't say will eventually outnumber regrets about what you did.",
         "type": "shower",
         "source": "generated"
       }
     ],
     "motivational": [
       {
-        "id": "gen_motiv_20261113_001",
-        "thought": "Your limitation is the story you've been telling yourself about your limitation. — Unknown",
+        "id": "gen_motiv_20261116_001",
+        "thought": "\"You miss 100% of the shots you don't take.\" — Wayne Gretzky",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_002",
-        "thought": "The regret of not trying will always outweigh the pain of failure. — Unknown",
+        "id": "gen_motiv_20261116_002",
+        "thought": "\"The only person you are destined to become is the person you decide to be.\" — Ralph Waldo Emerson",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_003",
-        "thought": "You are not behind. You are exactly where you need to be to become who you're meant to be. — Unknown",
+        "id": "gen_motiv_20261116_003",
+        "thought": "\"Comparison is the thief of joy.\" — Theodore Roosevelt",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_004",
-        "thought": "Momentum is a better teacher than motivation. Start moving and the clarity will follow. — Unknown",
+        "id": "gen_motiv_20261116_004",
+        "thought": "\"Your limitation—it's only your imagination.\" — Unknown",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_005",
-        "thought": "The difference between who you are and who you want to be is what you do. — Unknown",
+        "id": "gen_motiv_20261116_005",
+        "thought": "\"Don't watch the clock; do what it does. Keep going.\" — Sam Levenson",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_006",
-        "thought": "Your struggles today are building the strength you'll need tomorrow. — Unknown",
+        "id": "gen_motiv_20261116_006",
+        "thought": "\"The master has failed more times than the beginner has even tried.\" — Stephen McCranie",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_007",
-        "thought": "Every expert was once a beginner who refused to quit. — Unknown",
+        "id": "gen_motiv_20261116_007",
+        "thought": "\"Progress, not perfection.\" — Unknown",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_008",
-        "thought": "The only way out is through. The only way forward is to begin. — Unknown",
+        "id": "gen_motiv_20261116_008",
+        "thought": "\"You are not a drop in the ocean. You are the entire ocean in a drop.\" — Rumi",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_009",
-        "thought": "What you're afraid of is usually the thing you most need to do. — Unknown",
+        "id": "gen_motiv_20261116_009",
+        "thought": "\"The cave you fear to enter holds the treasure you seek.\" — Joseph Campbell",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_010",
-        "thought": "Growth happens in the space between comfort and panic. — Unknown",
+        "id": "gen_motiv_20261116_010",
+        "thought": "\"Discipline is choosing between what you want now and what you want most.\" — Unknown",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_011",
-        "thought": "You don't need permission to become yourself. — Unknown",
+        "id": "gen_motiv_20261116_011",
+        "thought": "\"Everything you want is on the other side of fear.\" — George Addair",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_012",
-        "thought": "The best time to plant a tree was twenty years ago. The second best time is now. — Ancient Proverb",
+        "id": "gen_motiv_20261116_012",
+        "thought": "\"Your past does not equal your future.\" — Tony Robbins",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_013",
-        "thought": "Your past is not your potential. Your potential is determined by what you do next. — Unknown",
+        "id": "gen_motiv_20261116_013",
+        "thought": "\"Small daily improvements add up to remarkable results.\" — Unknown",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_014",
-        "thought": "Discipline is choosing what you want most over what you want now. — Unknown",
+        "id": "gen_motiv_20261116_014",
+        "thought": "\"The only failure is not trying.\" — Unknown",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_015",
-        "thought": "The person who says it cannot be done should not interrupt the person doing it. — Chinese Proverb",
+        "id": "gen_motiv_20261116_015",
+        "thought": "\"You can't pour from an empty cup. Take care of yourself first.\" — Unknown",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_016",
-        "thought": "You are the only version of you that will ever exist. Make it count. — Unknown",
+        "id": "gen_motiv_20261116_016",
+        "thought": "\"Become who you are meant to be by refusing to be anything else.\" — Unknown",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_017",
-        "thought": "Comparison is the thief of progress. Focus on your own race. — Unknown",
+        "id": "gen_motiv_20261116_017",
+        "thought": "\"The secret is not in the destination—it's in who you become along the way.\" — Unknown",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_018",
-        "thought": "The obstacle in front of you is often the way through. — Unknown",
+        "id": "gen_motiv_20261116_018",
+        "thought": "\"Obstacles are detours in the right direction.\" — Unknown",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_019",
-        "thought": "What feels impossible today will feel inevitable in hindsight. — Unknown",
+        "id": "gen_motiv_20261116_019",
+        "thought": "\"Your struggle today becomes your strength tomorrow.\" — Unknown",
         "type": "motivational",
         "source": "generated"
       },
       {
-        "id": "gen_motiv_20261113_020",
-        "thought": "Consistency beats perfection, every single time. — Unknown",
+        "id": "gen_motiv_20261116_020",
+        "thought": "\"You are braver than you believe, stronger than you seem, and smarter than you think.\" — A.A. Milne",
         "type": "motivational",
         "source": "generated"
       }
     ],
     "darkjoke": [
       {
-        "id": "gen_dark_20261113_001",
-        "thought": "I told my wife she was drawing her eyebrows too high.\nShe looked surprised.",
+        "id": "gen_dark_20261116_001",
+        "thought": "I told my girlfriend she was drawing her eyebrows too high.\nShe looked surprised.",
         "type": "darkjoke",
         "source": "generated"
       },
       {
-        "id": "gen_dark_20261113_002",
-        "thought": "My grandfather said, \"Your generation is too reliant on technology.\"\nI unplugged his life support to prove him wrong.",
+        "id": "gen_dark_20261116_002",
+        "thought": "My therapist asked why I never finish anything.\nI said we could talk about it next we—",
         "type": "darkjoke",
         "source": "generated"
       },
       {
-        "id": "gen_dark_20261113_003",
-        "thought": "I'm reading a book on the history of glue.\nI can't put it down.",
-        "type": "darkjoke",
-        "source": "generated"
-      },
-      {
-        "id": "gen_dark_20261113_004",
-        "thought": "My friend said he was going to commit suicide.\nI said, \"You'll have to get in line.\"",
-        "type": "darkjoke",
-        "source": "generated"
-      },
-      {
-        "id": "gen_dark_20261113_005",
-        "thought": "I used to be addicted to soap, but I'm clean now.",
-        "type": "darkjoke",
-        "source": "generated"
-      },
-      {
-        "id": "gen_dark_20261113_006",
-        "thought": "My therapist asked how I felt about my childhood.\nI said, \"I'm not paying you to make me sad about things I've already forgotten.\"",
-        "type": "darkjoke",
-        "source": "generated"
-      },
-      {
-        "id": "gen_dark_20261113_007",
-        "thought": "I told my friend he was drawing his life conclusions too early.\nTurns out he was just hanging around.",
-        "type": "darkjoke",
-        "source": "generated"
-      },
-      {
-        "id": "gen_dark_20261113_008",
-        "thought": "Dating a vegan is great.\nMore meat for me.",
-        "type": "darkjoke",
-        "source": "generated"
-      },
-      {
-        "id": "gen_dark_20261113_009",
-        "thought": "My dad jokes that he's invisible.\nNo one's ever heard of him.",
-        "type": "darkjoke",
-        "source": "generated"
-      },
-      {
-        "id": "gen_dark_20261113_010",
+        "id": "gen_dark_20261116_003",
         "thought": "I have a stepladder because my real ladder left when I was just a kid.",
         "type": "darkjoke",
         "source": "generated"
       },
       {
-        "id": "gen_dark_20261113_011",
-        "thought": "My wife accused me of being emotionally unavailable.\nI didn't respond because I was busy not caring.",
+        "id": "gen_dark_20261116_004",
+        "thought": "People keep asking me how I stay so calm.\nI tell them it's the medication. Then I ask which medication they're referring to.",
         "type": "darkjoke",
         "source": "generated"
       },
       {
-        "id": "gen_dark_20261113_012",
-        "thought": "I told my boss I needed a mental health day.\nHe said I needed several.",
+        "id": "gen_dark_20261116_005",
+        "thought": "My wife accused me of being controlling.\nI told her that's ridiculous and to sit down and listen.",
         "type": "darkjoke",
         "source": "generated"
       },
       {
-        "id": "gen_dark_20261113_013",
-        "thought": "They say money can't buy happiness.\nBut it can buy a jet ski. Have you ever seen someone frown on a jet ski?\nYou probably have—that was me realizing I'd spent my daughter's college fund.",
+        "id": "gen_dark_20261116_006",
+        "thought": "I'm terrified of elevators, so I've been taking steps to avoid them.",
         "type": "darkjoke",
         "source": "generated"
       },
       {
-        "id": "gen_dark_20261113_014",
-        "thought": "My friend asked if I believed in life after death.\nI said, \"I don't know, but based on my dating history, I believe in suffering before it.\"",
+        "id": "gen_dark_20261116_007",
+        "thought": "The worst time to have a heart attack is during a game of charades.",
         "type": "darkjoke",
         "source": "generated"
       },
       {
-        "id": "gen_dark_20261113_015",
-        "thought": "I'm not saying I'm a terrible parent, but my kid's imaginary friend moved out.",
+        "id": "gen_dark_20261116_008",
+        "thought": "My son asked me what happens after we die.\nI said, \"You'll find out soon enough if you keep doing your math homework like that.\"",
         "type": "darkjoke",
         "source": "generated"
       },
       {
-        "id": "gen_dark_20261113_016",
-        "thought": "My therapist asked what my biggest fear was.\nI said, \"Becoming my father.\"\nShe said, \"You already have.\"",
+        "id": "gen_dark_20261116_009",
+        "thought": "I tried to organize a hide and seek tournament for orphans.\nTurns out it's impossible—they're too good at it.",
         "type": "darkjoke",
         "source": "generated"
       },
       {
-        "id": "gen_dark_20261113_017",
-        "thought": "I told my son he was adopted.\nHe cried for three hours.\nThe joke's on him—he's not.",
+        "id": "gen_dark_20261116_010",
+        "thought": "My doctor says I need to cut back on my drinking.\nSo I switched to a smaller glass.",
         "type": "darkjoke",
         "source": "generated"
       },
       {
-        "id": "gen_dark_20261113_018",
-        "thought": "People say I'm too negative.\nI disagree. I think they're just too optimistic.",
+        "id": "gen_dark_20261116_011",
+        "thought": "I'm starting to think my wife's cat doesn't like me.\nYesterday it knocked a glass of water on my laptop.\nToday it's knocking on the door—I think it's trying to finish the job.",
         "type": "darkjoke",
         "source": "generated"
       },
       {
-        "id": "gen_dark_20261113_019",
-        "thought": "I asked my mom why she never calls.\nShe said, \"I do call. I just hang up when you answer.\"",
+        "id": "gen_dark_20261116_012",
+        "thought": "I told my boss I needed a raise because I have three kids.\nHe said, \"That's not my problem.\"\nI said, \"Exactly—want to adopt one?\"",
         "type": "darkjoke",
         "source": "generated"
       },
       {
-        "id": "gen_dark_20261113_020",
-        "thought": "My doctor told me I need to watch my drinking.\nSo now I drink in front of a mirror.",
+        "id": "gen_dark_20261116_013",
+        "thought": "My therapist says I'm in denial.\nI said, \"No I'm not.\"",
+        "type": "darkjoke",
+        "source": "generated"
+      },
+      {
+        "id": "gen_dark_20261116_014",
+        "thought": "I spent $3,000 on a fancy gym membership.\nHaven't used it in eight months.\nBut at least I have a really expensive coat rack.",
+        "type": "darkjoke",
+        "source": "generated"
+      },
+      {
+        "id": "gen_dark_20261116_015",
+        "thought": "When my dad left, he said he needed to find himself.\nI told him to check the liquor aisle—that's usually where he ends up.",
+        "type": "darkjoke",
+        "source": "generated"
+      },
+      {
+        "id": "gen_dark_20261116_016",
+        "thought": "I asked my friend how he stays in shape.\nHe said, \"Simple—I watch what I eat.\"\nI said, \"That's not exercise, that's just being neurotic.\"\nHe said, \"I know, but at least I'm entertained.\"",
+        "type": "darkjoke",
+        "source": "generated"
+      },
+      {
+        "id": "gen_dark_20261116_017",
+        "thought": "My wife left me because she said I was too negative.\nGood riddance.",
+        "type": "darkjoke",
+        "source": "generated"
+      },
+      {
+        "id": "gen_dark_20261116_018",
+        "thought": "I love my job in quality control.\nNothing gets past me—except my kids' phone bills.",
+        "type": "darkjoke",
+        "source": "generated"
+      },
+      {
+        "id": "gen_dark_20261116_019",
+        "thought": "The doctor told me I have six months to live.\nWhen I couldn't pay the bill, he said I have a year.",
+        "type": "darkjoke",
+        "source": "generated"
+      },
+      {
+        "id": "gen_dark_20261116_020",
+        "thought": "I'd tell you my joke about construction, but I'm still working on it.",
         "type": "darkjoke",
         "source": "generated"
       }
